@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<!-- saved from url=(0074)file:///Users/marikaallomello/Downloads/CASA_BISOU_ultra_pro_clean_v3.html -->
+<html lang="it"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Bisou Guide</title>
+<style>
+:root {
+  --bg:#f7f5ef;
+  --card:#ffffff;
+  --green:#244434;
+  --green-2:#315a45;
+  --gold:#c8a55a;
+  --text:#213027;
+  --muted:#6d7b73;
+  --line:rgba(36,68,52,.12);
+  --shadow:0 10px 30px rgba(26,39,31,.10);
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:linear-gradient(180deg,#faf8f2 0%, #f2efe7 100%);
+  color:var(--text);
+}
+.app {
+  max-width:480px;
+  margin:0 auto;
+  padding:12px 10px 28px;
+}
+.hero {
+  background:linear-gradient(145deg,var(--green) 0%, var(--green-2) 100%);
+  color:#fff;
+  border-radius:22px;
+  padding:18px 16px 16px;
+  box-shadow:var(--shadow);
+}
+.brand {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:8px 12px;
+  border-radius:999px;
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.16);
+  font-size:12px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.brand-dot {
+  width:8px;height:8px;border-radius:50%;
+  background:var(--gold);
+}
+.hero h1 {
+  margin:14px 0 6px;
+  font-size:30px;
+  letter-spacing:-.03em;
+}
+.hero p {
+  margin:0;
+  line-height:1.45;
+  color:rgba(255,255,255,.88);
+  font-size:14px;
+}
+.lang-tabs {
+  display:flex;
+  gap:8px;
+  margin-top:16px;
+}
+.lang-btn {
+  border:none;
+  padding:10px 14px;
+  border-radius:999px;
+  background:rgba(255,255,255,.10);
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+}
+.lang-btn.active {
+  background:linear-gradient(180deg,var(--gold) 0%, #b88e43 100%);
+}
+.quickbar {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin:14px 0 16px;
+}
+.pill-link {
+  text-decoration:none;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  background:var(--card);
+  color:var(--green);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:14px 12px;
+  font-weight:700;
+  box-shadow:var(--shadow);
+}
+.grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.card {
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:18px 16px;
+  box-shadow:var(--shadow);
+  cursor:pointer;
+}
+.icon {
+  width:48px;
+  height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:16px;
+  background:linear-gradient(180deg,#f9f3e6 0%, #f3e5c1 100%);
+  font-size:16px;
+}
+.card-title {
+  margin:14px 0 5px;
+  font-size:16px;
+  font-weight:800;
+  color:var(--green);
+}
+.card-sub {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.4;
+}
+.foot {
+  margin-top:18px;
+  text-align:center;
+  color:var(--muted);
+  font-size:12px;
+}
+.screen { display:none; margin-top:14px; }
+.screen.active { display:block; }
+.home.hidden { display:none; }
+
+.panel {
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:28px;
+  padding:20px 18px 18px;
+  box-shadow:var(--shadow);
+}
+.panel-head {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom:10px;
+}
+.panel-icon {
+  width:54px;height:54px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:18px;
+  background:linear-gradient(180deg,#f7f1e2 0%, #ecd29d 100%);
+  font-size:22px;
+}
+.panel h2 {
+  margin:0;
+  color:var(--green);
+  font-size:24px;
+  letter-spacing:-.03em;
+}
+.intro {
+  color:var(--muted);
+  line-height:1.5;
+  margin:8px 0 16px;
+  font-size:14px;
+}
+.stack {
+  display:grid;
+  gap:10px;
+}
+.box {
+  font-weight:500;
+}
+.box::first-line{font-weight:700}
+.box strong, .box b{font-weight:800}
+.box {
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:14px;
+  background:linear-gradient(180deg,#fff 0%, #fbfaf6 100%);
+  line-height:1.45;
+  font-size:13px;
+}
+.note {
+  margin-top:12px;
+  padding:14px;
+  border-radius:18px;
+  background:linear-gradient(180deg,#fff9ec 0%, #fff4d8 100%);
+  border:1px solid rgba(200,165,90,.32);
+  color:#5d4b22;
+  line-height:1.42;
+  font-size:13px;
+}
+.link-list {
+  display:grid;
+  gap:10px;
+}
+.link-btn {
+  text-decoration:none;
+  color:var(--green);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:14px;
+}
+.link-btn small {
+  display:block;
+  color:var(--muted);
+  margin-top:3px;
+}
+.back {
+  width:100%;
+  margin-top:16px;
+  padding:14px 16px;
+  border:none;
+  border-radius:18px;
+  background:linear-gradient(180deg,var(--green) 0%, #1e382b 100%);
+  color:#fff;
+  font-size:15px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+a { word-break:break-word; }
+
+@media (max-width: 430px) {
+  .app { padding:10px 8px 24px; }
+  .brand { font-size:11px; padding:7px 10px; gap:8px; }
+  .hero h1 { font-size:26px; }
+  .hero p { font-size:12px; }
+  .card { padding:10px 10px; border-radius:16px; }
+  .icon { width:34px; height:34px; font-size:18px; border-radius:12px; }
+  .card-title { font-size:14px; margin:8px 0 2px; }
+  .card-sub { font-size:11px; }
+  .pill-link { font-size:13px; padding:10px 8px; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <section class="hero">
+    <div class="brand"><span class="brand-dot"></span> Casa Bisou • Digital Guide</div>
+    <h1>CASA BISOU</h1>
+    <p data-i18n="hero_sub">Guida digitale elegante e pratica. Tutto ciò che vi serve, in un click.</p>
+    <div class="lang-tabs">
+      <button class="lang-btn active" data-lang="it">IT</button>
+      <button class="lang-btn" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+  </section>
+
+  <div id="home" class="home">
+    <div class="quickbar">
+      <a class="pill-link" href="https://wa.me/33678562194" target="_blank" rel="noopener noreferrer">💬 <span data-i18n="contact_us">Contattaci</span></a>
+      <a class="pill-link" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Bisou%2016%20rue%20du%20Pr%C3%A9%20Cannes" target="_blank" rel="noopener noreferrer">📍 <span data-i18n="open_map">Apri mappa</span></a>
+    </div>
+    <div class="grid">
+      <article class="card" onclick="openScreen(&#39;checkin&#39;)">
+      <div class="icon">🔑</div>
+      <div class="card-title" data-i18n="nav_checkin">Check-in</div>
+      <div class="card-sub" data-i18n="nav_checkin_sub">Accesso e arrivo</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;checkout&#39;)">
+      <div class="icon">🚪</div>
+      <div class="card-title" data-i18n="nav_checkout">Check-out</div>
+      <div class="card-sub" data-i18n="nav_checkout_sub">Partenza e checklist</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;wifi&#39;)">
+      <div class="icon">📶</div>
+      <div class="card-title" data-i18n="nav_wifi">Wi-Fi</div>
+      <div class="card-sub" data-i18n="nav_wifi_sub">Rete e password</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;climate&#39;)">
+      <div class="icon">❄️</div>
+      <div class="card-title" data-i18n="nav_climate">Clima</div>
+      <div class="card-sub" data-i18n="nav_climate_sub">Aria e riscaldamento</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;bathroom&#39;)">
+      <div class="icon">🚽</div>
+      <div class="card-title" data-i18n="nav_bathroom">Bagno</div>
+      <div class="card-sub" data-i18n="nav_bathroom_sub">Info importanti</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;rules&#39;)">
+      <div class="icon">🏠</div>
+      <div class="card-title" data-i18n="nav_rules">Regole</div>
+      <div class="card-sub" data-i18n="nav_rules_sub">Casa e animali</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;parking&#39;)">
+      <div class="icon">🅿️</div>
+      <div class="card-title" data-i18n="nav_parking">Parcheggio</div>
+      <div class="card-sub" data-i18n="nav_parking_sub">Forville e percorso</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;restaurants&#39;)">
+      <div class="icon">🍽️</div>
+      <div class="card-title" data-i18n="nav_restaurants">Ristoranti</div>
+      <div class="card-sub" data-i18n="nav_restaurants_sub">I nostri consigli</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;beaches&#39;)">
+      <div class="icon">🏖️</div>
+      <div class="card-title" data-i18n="nav_beaches">Spiagge</div>
+      <div class="card-sub" data-i18n="nav_beaches_sub">Mare, sport, boat transfer</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;map&#39;)">
+      <div class="icon">🗺️</div>
+      <div class="card-title" data-i18n="nav_map">Mappa zona</div>
+      <div class="card-sub" data-i18n="nav_map_sub">Dove siamo</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;luggage&#39;)">
+      <div class="icon">🧳</div>
+      <div class="card-title" data-i18n="nav_luggage">Bagagli</div>
+      <div class="card-sub" data-i18n="nav_luggage_sub">Dopo il check-out</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;trash&#39;)">
+      <div class="icon">🗑️</div>
+      <div class="card-title" data-i18n="nav_trash">Spazzatura</div>
+      <div class="card-sub" data-i18n="nav_trash_sub">Dove buttarla</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;general&#39;)">
+      <div class="icon">ℹ️</div>
+      <div class="card-title" data-i18n="nav_general">Info generali</div>
+      <div class="card-sub" data-i18n="nav_general_sub">Elettrodomestici</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;contact&#39;)">
+      <div class="icon">📞</div>
+      <div class="card-title" data-i18n="nav_contact">Contatti</div>
+      <div class="card-sub" data-i18n="nav_contact_sub">WhatsApp, telefono, email</div>
+    </article>
+<article class="card" onclick="openScreen(&#39;thanks&#39;)">
+      <div class="icon">💛</div>
+      <div class="card-title" data-i18n="nav_thanks">Grazie</div>
+      <div class="card-sub" data-i18n="nav_thanks_sub">Buon soggiorno</div>
+    </article>
+    </div>
+    <div class="foot" data-i18n="home_footer">Casa Bisou • guida ospiti digitale</div>
+  </div>
+
+  <section id="checkin" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🔑</div><h2 data-i18n="checkin_title">Check-in</h2></div><div class="intro" data-i18n="checkin_intro">Tutto quello che serve per arrivare senza stress.</div><div class="stack"><div class="box" data-i18n="checkin_a">Il check-in è disponibile dalle 16:00.</div><div class="box" data-i18n="checkin_b">L’accesso avviene tramite portone con codice.</div><div class="box" data-i18n="checkin_c">Una volta entrati, troverete le scatoline delle chiavi all’interno, sulla sinistra.</div><div class="box" data-i18n="checkin_d">Tutto l’immobile fa parte della nostra struttura.</div><div class="box" data-i18n="checkin_e">Riceverete il codice e le istruzioni il giorno stesso dell’arrivo.</div></div><div class="note" data-i18n="checkin_note">In caso di arrivo tardivo, nessun problema: potrete entrare in autonomia.</div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="checkout" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🚪</div><h2 data-i18n="checkout_title">Check-out</h2></div><div class="intro" data-i18n="checkout_intro">Piccola checklist prima di partire.</div><div class="stack"><div class="box" data-i18n="checkout_a">Il check-out è entro le 10:00.</div><div class="box" data-i18n="checkout_b">Vi chiediamo gentilmente di rispettare questo orario per permetterci di preparare al meglio l’appartamento per gli ospiti successivi.</div><div class="box" data-i18n="checkout_c">Spegnere luci, climatizzazione e riscaldamento.</div><div class="box" data-i18n="checkout_d">Chiudere porte e finestre.</div><div class="box" data-i18n="checkout_e">Lasciare le chiavi nella keybox.</div></div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="wifi" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">📶</div><h2 data-i18n="wifi_title">Wi-Fi</h2></div><div class="intro" data-i18n="wifi_intro">Dettagli di connessione.</div><div class="stack"><div class="box"><strong data-i18n="wifi_network">Nome rete</strong><br>FREEBOX-5DEB8C</div><div class="box"><strong data-i18n="wifi_password">Password</strong><br>villabisou</div></div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="climate" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">❄️</div><h2 data-i18n="climate_title">Climatizzazione / Riscaldamento</h2></div><div class="intro" data-i18n="climate_intro">Usateli pure bene. Sprecarli no.</div><div class="stack"><div class="box" data-i18n="climate_a">Utilizzare il sistema in modo responsabile durante il soggiorno.</div><div class="box" data-i18n="climate_b">Spegnere sempre quando uscite di casa.</div></div><div class="note" data-i18n="climate_note">Un piccolo gesto per voi, una grande differenza per l’ambiente.</div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="bathroom" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🚽</div><h2 data-i18n="bath_title">Bagno</h2></div><div class="intro" data-i18n="bath_intro">Questo punto è davvero importante.</div><div class="stack"><div class="box" data-i18n="bath_a">Nel WC va buttata solo carta igienica.</div><div class="box" data-i18n="bath_b">No salviette, anche se indicate come biodegradabili o flushable.</div><div class="box" data-i18n="bath_c">No assorbenti, carta da cucina o altri prodotti igienici.</div><div class="box" data-i18n="bath_d">Nient’altro, davvero.</div></div><div class="note" data-i18n="bath_note">Problemi di scarico = interventi costosi 😊🙏</div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="rules" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🏠</div><h2 data-i18n="rules_title">Regole della casa</h2></div><div class="intro" data-i18n="rules_intro">Poche regole semplici per il rispetto di tutti.</div><div class="stack"><div class="box" data-i18n="rules_a">Vietato fumare all’interno. Solo in terrazza, se presente.</div><div class="box" data-i18n="rules_b">Evitare rumori dopo le 22:00.</div><div class="box" data-i18n="rules_c">Solo gli ospiti registrati possono soggiornare nell’appartamento.</div><div class="box" data-i18n="rules_d">Abbiate cura degli spazi come se fossero vostri.</div><div class="box" data-i18n="rules_e">Gli animali sono ammessi se di piccola o media taglia, nel rispetto dei luoghi e delle persone che soggiornano negli altri appartamenti.</div><div class="box" data-i18n="rules_f">È richiesto un supplemento di 50€ per le pulizie aggiuntive legate alla presenza di animali.</div></div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="parking" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🅿️</div><h2 data-i18n="parking_title">Parcheggio</h2></div><div class="intro" data-i18n="parking_intro">Le opzioni più comode vicino all’appartamento.</div><div class="stack"><div class="box" data-i18n="parking_a">Nelle strade adiacenti si trovano diversi posti a pagamento, secondo disponibilità.</div><div class="box" data-i18n="parking_b">A circa 3 minuti a piedi c’è il grande parcheggio coperto Parking Forville.</div><div class="box" data-i18n="parking_c">Per il rientro, è consigliato uscire lato Rue des Suisses.</div></div><div class="link-list"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Parking%20Forville%20Cannes" target="_blank" rel="noopener noreferrer"><span>Parking Forville<small>Google Maps</small></span><span>↗</span></a><a class="link-btn" href="https://www.google.com/maps/dir/16+Rue+du+Pr%C3%A9,+06400+Cannes/Pharmacie+du+Suquet,+16+Rue+des+Suisses,+06400+Cannes/@43.5511704,7.0066514,17z/data=!4m14!4m13!1m5!1m1!1s0x12ce8189a8cef699:0xa07eab2c73e78844!2m2!1d7.0092278!2d43.5503716!1m5!1m1!1s0x12ce8189844b19a7:0xb38909b0f6d727!2m2!1d7.0090877!2d43.5520145!3e2?entry=ttu&amp;g_ep=EgoyMDI2MDQwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span>Rue des Suisses<small>Percorso consigliato</small></span><span>↗</span></a></div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="restaurants" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🍽️</div><h2 data-i18n="restaurants_title">Ristoranti consigliati</h2></div><div class="intro" data-i18n="restaurants_intro">Tutto sotto casa, nel quartiere storico del Suquet.</div><div class="link-list">
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Cantine%20Proven%C3%A7ale%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>La Cantine Provençale</b><small data-i18n="rest1">Cucina locale, semplice e ottima</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Terrasse%20Forville%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>La Terrasse Forville</b><small data-i18n="rest2">Ostriche e gamberi • ideale a pranzo</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Sousta%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>La Sousta</b><small data-i18n="rest3">Atmosfera conviviale e indirizzo molto apprezzato</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Machou%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>Le Machou</b><small data-i18n="rest4">Carne, vini e qualità top</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Lucky%20You%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>Lucky You</b><small data-i18n="rest5">Mix cucina francese / italiana molto amato</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tuc%20Tuc%20Thai%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>Tuc Tuc Thai</b><small data-i18n="rest6">Cucina thai • fresca e gustosa</small></span><span>↗</span></a>
+  </div><div class="note" data-i18n="restaurants_note">Il Suquet è il cuore storico di Cannes: perfetto per passeggiare la sera tra ristoranti e viuzze tipiche.</div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="beaches" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🏖️</div><h2 data-i18n="beaches_title">Spiagge</h2></div><div class="intro" data-i18n="beaches_intro">Il bello vero? Siete a circa 200 metri dal mare.</div><div class="link-list">
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Plages%20du%20Midi%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>Plages du Midi</b><small data-i18n="beach1">Circa 5 minuti a piedi • spiagge di sabbia • meno affollate della Croisette • pubbliche e private</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://share.google/xYHj1EDYIUeIAWSzt" target="_blank" rel="noopener noreferrer"><span><b>Plages de la Croisette</b><small data-i18n="beach2">Spiagge iconiche di Cannes • stabilimenti privati • ristoranti • lettini • sport nautici</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bijou%20Plage%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>Bijou Plage</b><small data-i18n="beach3">Una delle spiagge più belle di Cannes • atmosfera chic e tranquilla</small></span><span>↗</span></a>
+    <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Majestic%20Ski%20Club%20Cannes" target="_blank" rel="noopener noreferrer"><span><b>Majestic Ski Club</b><small data-i18n="beach4">Sport nautici &amp; boat transfer</small></span><span>↗</span></a>
+  </div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="map" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🗺️</div><h2 data-i18n="map_title">Mappa zona</h2></div><div class="intro" data-i18n="map_intro">Per orientarvi subito e vedere il punto preciso di Casa Bisou.</div><div class="stack"><div class="box" data-i18n="map_a">Casa Bisou si trova al 16 rue du Pré, nel cuore del Suquet a Cannes.</div><div class="box" data-i18n="map_b">Da qui potete raggiungere a piedi mare, Marché Forville, Vieux Port, ristoranti e centro città.</div></div><div class="link-list"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Bisou%2016%20rue%20du%20Pr%C3%A9%20Cannes" target="_blank" rel="noopener noreferrer"><span>Casa Bisou<small>16 rue du Pré • Cannes</small></span><span>↗</span></a></div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="luggage" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🧳</div><h2 data-i18n="luggage_title">Deposito bagagli</h2></div><div class="intro" data-i18n="luggage_intro">Meglio dirlo chiaramente che creare false speranze.</div><div class="stack"><div class="box" data-i18n="luggage_a">Purtroppo non disponiamo di un servizio di deposito bagagli dopo il check-out.</div></div><div class="note" data-i18n="luggage_note">Vi consigliamo quindi di organizzarvi in anticipo per il giorno della partenza.</div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="trash" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">🗑️</div><h2 data-i18n="trash_title">Spazzatura</h2></div><div class="intro" data-i18n="trash_intro">Per mantenere l’appartamento pulito e senza insetti.</div><div class="stack"><div class="box" data-i18n="trash_a">Vi chiediamo gentilmente di buttare la spazzatura ogni giorno.</div><div class="box" data-i18n="trash_b">Questo aiuta a evitare insetti indesiderati, soprattutto con il caldo.</div></div><div class="link-list"><a class="link-btn" href="https://www.google.com/maps/dir/16+Rue+du+Pr%C3%A9,+06400+Cannes/43.54935,7.008714/@43.5498608,7.0064044,17z/data=!4m9!4m8!1m5!1m1!1s0x12ce8189a8cef699:0xa07eab2c73e78844!2m2!1d7.0092278!2d43.5503716!1m0!3e2?entry=ttu&amp;g_ep=EgoyMDI2MDQwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span>Punto raccolta<small>Google Maps</small></span><span>↗</span></a></div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="general" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">ℹ️</div><h2 data-i18n="general_title">Info generali</h2></div><div class="intro" data-i18n="general_intro">Sezione pronta per aggiungere le istruzioni pratiche della casa.</div><div class="stack"><div class="box" data-i18n="general_a">Qui potrai spiegare come usare forno, piano cottura, climatizzazione, lavatrice, televisione, macchina del caffè, ecc.</div><div class="box" data-i18n="general_b">Puoi anche aggiungere raccolta rifiuti, acqua calda, interruttori, telecomandi e altre informazioni utili.</div></div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="contact" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">📞</div><h2 data-i18n="contact_title">Contatti</h2></div><div class="intro" data-i18n="contact_intro">Per qualsiasi necessità durante il soggiorno.</div><div class="stack"><div class="box" data-i18n="contact_a">Se avete bisogno di aiuto o se si presenta un problema, vi chiediamo di contattarci subito via WhatsApp, telefono o email.</div></div><div class="link-list">
+    <a class="link-btn" href="https://wa.me/33678562194" target="_blank" rel="noopener noreferrer"><span>WhatsApp<small>+33 6 78 56 21 94</small></span><span>↗</span></a>
+    <a class="link-btn" href="tel:+33678562194" target="_blank" rel="noopener noreferrer"><span>Telefono<small>+33 6 78 56 21 94</small></span><span>↗</span></a>
+    <a class="link-btn" href="mailto:casabisou@gmail.com" target="_blank" rel="noopener noreferrer"><span>Email<small>casabisou@gmail.com</small></span><span>↗</span></a>
+  </div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+
+  <section id="thanks" class="screen"><div class="panel"><div class="panel-head"><div class="panel-icon">💛</div><h2 data-i18n="thanks_title">Grazie</h2></div><div class="intro" data-i18n="thanks_intro">Grazie per aver scelto Casa Bisou.</div><div class="stack"><div class="box" data-i18n="thanks_a">Se vi siete trovati bene, una recensione è sempre molto apprezzata.</div></div><div class="note" data-i18n="thanks_note">Buon soggiorno e grazie ancora per la vostra fiducia.</div><button class="back" onclick="goHome()" data-i18n="back_home">← Torna alla home</button></div></section>
+</div>
+
+<script>
+const translations = {"it": {"hero_sub": "Guida digitale elegante e pratica. Tutto ciò che vi serve, in un click.", "contact_us": "Contattaci", "open_map": "Apri mappa", "home_footer": "Casa Bisou • guida ospiti digitale", "back_home": "← Torna alla home", "nav_checkin": "Check-in", "nav_checkin_sub": "Accesso e arrivo", "nav_checkout": "Check-out", "nav_checkout_sub": "Partenza e checklist", "nav_wifi": "Wi-Fi", "nav_wifi_sub": "Rete e password", "nav_climate": "Clima", "nav_climate_sub": "Aria e riscaldamento", "nav_bathroom": "Bagno", "nav_bathroom_sub": "Info importanti", "nav_rules": "Regole", "nav_rules_sub": "Casa e animali", "nav_parking": "Parcheggio", "nav_parking_sub": "Forville e percorso", "nav_restaurants": "Ristoranti", "nav_restaurants_sub": "I nostri consigli", "nav_beaches": "Spiagge", "nav_beaches_sub": "Mare, sport, boat transfer", "nav_map": "Mappa zona", "nav_map_sub": "Dove siamo", "nav_luggage": "Bagagli", "nav_luggage_sub": "Dopo il check-out", "nav_trash": "Spazzatura", "nav_trash_sub": "Dove buttarla", "nav_general": "Info generali", "nav_general_sub": "Elettrodomestici", "nav_contact": "Contatti", "nav_contact_sub": "WhatsApp, telefono, email", "nav_thanks": "Grazie", "nav_thanks_sub": "Buon soggiorno", "checkin_title": "Check-in", "checkin_intro": "Tutto quello che serve per arrivare senza stress.", "checkin_a": "Il check-in è disponibile dalle 16:00.", "checkin_b": "L’accesso avviene tramite portone con codice.", "checkin_c": "Una volta entrati, troverete le scatoline delle chiavi all’interno, sulla sinistra.", "checkin_d": "Tutto l’immobile fa parte della nostra struttura.", "checkin_e": "Riceverete il codice e le istruzioni il giorno stesso dell’arrivo.", "checkin_note": "In caso di arrivo tardivo, nessun problema: potrete entrare in autonomia.", "checkout_title": "Check-out", "checkout_intro": "Piccola checklist prima di partire.", "checkout_a": "Il check-out è entro le 10:00.", "checkout_b": "Vi chiediamo gentilmente di rispettare questo orario per permetterci di preparare al meglio l’appartamento per gli ospiti successivi.", "checkout_c": "Spegnere luci, climatizzazione e riscaldamento.", "checkout_d": "Chiudere porte e finestre.", "checkout_e": "Lasciare le chiavi nella keybox.", "wifi_title": "Wi-Fi", "wifi_intro": "Dettagli di connessione.", "wifi_network": "Nome rete", "wifi_password": "Password", "climate_title": "Climatizzazione / Riscaldamento", "climate_intro": "Usateli pure bene. Sprecarli no.", "climate_a": "Utilizzare il sistema in modo responsabile durante il soggiorno.", "climate_b": "Spegnere sempre quando uscite di casa.", "climate_note": "Un piccolo gesto per voi, una grande differenza per l’ambiente.", "bath_title": "Bagno", "bath_intro": "Questo punto è davvero importante.", "bath_a": "Nel WC va buttata solo carta igienica.", "bath_b": "No salviette, anche se indicate come biodegradabili o flushable.", "bath_c": "No assorbenti, carta da cucina o altri prodotti igienici.", "bath_d": "Nient’altro, davvero.", "bath_note": "Problemi di scarico = interventi costosi 😊🙏", "rules_title": "Regole della casa", "rules_intro": "Poche regole semplici per il rispetto di tutti.", "rules_a": "Vietato fumare all’interno. Solo in terrazza, se presente.", "rules_b": "Evitare rumori dopo le 22:00.", "rules_c": "Solo gli ospiti registrati possono soggiornare nell’appartamento.", "rules_d": "Abbiate cura degli spazi come se fossero vostri.", "rules_e": "Gli animali sono ammessi se di piccola o media taglia, nel rispetto dei luoghi e delle persone che soggiornano negli altri appartamenti.", "rules_f": "È richiesto un supplemento di 50€ per le pulizie aggiuntive legate alla presenza di animali.", "parking_title": "Parcheggio", "parking_intro": "Le opzioni più comode vicino all’appartamento.", "parking_a": "Nelle strade adiacenti si trovano diversi posti a pagamento, secondo disponibilità.", "parking_b": "A circa 3 minuti a piedi c’è il grande parcheggio coperto Parking Forville.", "parking_c": "Per il rientro, è consigliato uscire lato Rue des Suisses.", "restaurants_title": "Ristoranti consigliati", "restaurants_intro": "Tutto sotto casa, nel quartiere storico del Suquet.", "restaurants_note": "Il Suquet è il cuore storico di Cannes: perfetto per passeggiare la sera tra ristoranti e viuzze tipiche.", "rest1": "Cucina locale, semplice e ottima", "rest2": "Ostriche e gamberi • ideale a pranzo", "rest3": "Atmosfera conviviale e indirizzo molto apprezzato", "rest4": "Carne, vini e qualità top", "rest5": "Mix cucina francese / italiana molto amato", "rest6": "Cucina thai • fresca e gustosa", "beaches_title": "Spiagge", "beaches_intro": "Il bello vero? Siete a circa 200 metri dal mare.", "beach1": "Circa 5 minuti a piedi • spiagge di sabbia • meno affollate della Croisette • pubbliche e private", "beach2": "Spiagge iconiche di Cannes • stabilimenti privati • ristoranti • lettini • sport nautici", "beach3": "Una delle spiagge più belle di Cannes • atmosfera chic e tranquilla", "beach4": "Sport nautici & boat transfer", "map_title": "Mappa zona", "map_intro": "Per orientarvi subito e vedere il punto preciso di Casa Bisou.", "map_a": "Casa Bisou si trova al 16 rue du Pré, nel cuore del Suquet a Cannes.", "map_b": "Da qui potete raggiungere a piedi mare, Marché Forville, Vieux Port, ristoranti e centro città.", "luggage_title": "Deposito bagagli", "luggage_intro": "Meglio dirlo chiaramente che creare false speranze.", "luggage_a": "Purtroppo non disponiamo di un servizio di deposito bagagli dopo il check-out.", "luggage_note": "Vi consigliamo quindi di organizzarvi in anticipo per il giorno della partenza.", "trash_title": "Spazzatura", "trash_intro": "Per mantenere l’appartamento pulito e senza insetti.", "trash_a": "Vi chiediamo gentilmente di buttare la spazzatura ogni giorno.", "trash_b": "Questo aiuta a evitare insetti indesiderati, soprattutto con il caldo.", "general_title": "Info generali", "general_intro": "Sezione pronta per aggiungere le istruzioni pratiche della casa.", "general_a": "Qui potrai spiegare come usare forno, piano cottura, climatizzazione, lavatrice, televisione, macchina del caffè, ecc.", "general_b": "Puoi anche aggiungere raccolta rifiuti, acqua calda, interruttori, telecomandi e altre informazioni utili.", "contact_title": "Contatti", "contact_intro": "Per qualsiasi necessità durante il soggiorno.", "contact_a": "Se avete bisogno di aiuto o se si presenta un problema, vi chiediamo di contattarci subito via WhatsApp, telefono o email.", "thanks_title": "Grazie", "thanks_intro": "Grazie per aver scelto Casa Bisou.", "thanks_a": "Se vi siete trovati bene, una recensione è sempre molto apprezzata.", "thanks_note": "Buon soggiorno e grazie ancora per la vostra fiducia."}, "fr": {"hero_sub": "Guide digitale élégante et pratique. Tout ce qu’il vous faut, en un clic.", "contact_us": "Nous contacter", "open_map": "Ouvrir la carte", "home_footer": "Casa Bisou • guide digitale voyageurs", "back_home": "← Retour à l’accueil", "nav_checkin": "Check-in", "nav_checkin_sub": "Accès et arrivée", "nav_checkout": "Check-out", "nav_checkout_sub": "Départ et checklist", "nav_wifi": "Wi‑Fi", "nav_wifi_sub": "Réseau et mot de passe", "nav_climate": "Climatisation", "nav_climate_sub": "Air et chauffage", "nav_bathroom": "Salle de bain", "nav_bathroom_sub": "Infos importantes", "nav_rules": "Règlement", "nav_rules_sub": "Maison et animaux", "nav_parking": "Parking", "nav_parking_sub": "Forville et trajet", "nav_restaurants": "Restaurants", "nav_restaurants_sub": "Nos conseils", "nav_beaches": "Plages", "nav_beaches_sub": "Mer, sports, boat transfer", "nav_map": "Carte", "nav_map_sub": "Où nous sommes", "nav_luggage": "Bagages", "nav_luggage_sub": "Après le check-out", "nav_trash": "Poubelles", "nav_trash_sub": "Où les jeter", "nav_general": "Infos générales", "nav_general_sub": "Électroménager", "nav_contact": "Contacts", "nav_contact_sub": "WhatsApp, téléphone, email", "nav_thanks": "Merci", "nav_thanks_sub": "Bon séjour", "checkin_title": "Check-in", "checkin_intro": "Tout ce qu’il faut pour une arrivée sans stress.", "checkin_a": "Le check-in est possible à partir de 16h00.", "checkin_b": "L’accès se fait par le portail / la porte d’entrée avec un code.", "checkin_c": "Une fois à l’intérieur, vous trouverez les boîtes à clés sur la gauche.", "checkin_d": "L’ensemble de l’immeuble fait partie de notre structure.", "checkin_e": "Vous recevrez le code et les instructions le jour de votre arrivée.", "checkin_note": "En cas d’arrivée tardive, aucun souci : vous pourrez entrer en toute autonomie.", "checkout_title": "Check-out", "checkout_intro": "Petite checklist avant de partir.", "checkout_a": "Le check-out se fait avant 10h00.", "checkout_b": "Nous vous remercions de respecter cet horaire afin que nous puissions préparer l’appartement dans les meilleures conditions pour les voyageurs suivants.", "checkout_c": "Éteindre les lumières, la climatisation et le chauffage.", "checkout_d": "Fermer portes et fenêtres.", "checkout_e": "Remettre les clés dans la boîte à clés.", "wifi_title": "Wi‑Fi", "wifi_intro": "Détails de connexion.", "wifi_network": "Nom du réseau", "wifi_password": "Mot de passe", "climate_title": "Climatisation / Chauffage", "climate_intro": "Le confort, oui. Le gaspillage, non.", "climate_a": "Merci d’utiliser le système de manière responsable pendant votre séjour.", "climate_b": "Merci de l’éteindre lorsque vous quittez l’appartement.", "climate_note": "Un petit geste pour vous, une vraie différence pour l’environnement.", "bath_title": "Salle de bain", "bath_intro": "Ce point est vraiment important.", "bath_a": "Merci de ne rien jeter dans les WC sauf du papier toilette.", "bath_b": "Pas de lingettes, même dites biodégradables ou flushables.", "bath_c": "Pas de protections hygiéniques, ni essuie-tout, ni autre produit.", "bath_d": "Rien d’autre, vraiment.", "bath_note": "Problème d’évacuation = intervention coûteuse 😊🙏", "rules_title": "Règlement intérieur", "rules_intro": "Quelques règles simples pour le respect de tous.", "rules_a": "Interdiction de fumer à l’intérieur. Seulement en terrasse si elle existe.", "rules_b": "Merci d’éviter le bruit après 22h00.", "rules_c": "Seuls les voyageurs enregistrés sont autorisés à séjourner dans l’appartement.", "rules_d": "Merci de prendre soin des lieux comme s’il s’agissait des vôtres.", "rules_e": "Les animaux sont admis s’ils sont de petite ou moyenne taille, dans le respect des lieux et des personnes séjournant dans les autres appartements.", "rules_f": "Un supplément de 50€ est demandé pour le nettoyage additionnel lié à la présence d’animaux.", "parking_title": "Parking", "parking_intro": "Les options les plus pratiques près de l’appartement.", "parking_a": "Des places payantes sont disponibles dans les rues adjacentes selon disponibilité.", "parking_b": "À environ 3 minutes à pied, vous trouverez le grand parking couvert Forville.", "parking_c": "Pour le retour, il est conseillé de sortir côté Rue des Suisses.", "restaurants_title": "Restaurants conseillés", "restaurants_intro": "Tout est juste en bas, dans le quartier historique du Suquet.", "restaurants_note": "Le Suquet est le cœur historique de Cannes : parfait pour se promener le soir entre ruelles et restaurants.", "rest1": "Cuisine locale, simple et excellente", "rest2": "Huîtres et gambas • idéal pour le déjeuner", "rest3": "Ambiance conviviale et adresse très appréciée", "rest4": "Viandes, vins et excellente qualité", "rest5": "Mélange cuisine française / italienne très apprécié", "rest6": "Cuisine thaï • fraîche et savoureuse", "beaches_title": "Plages", "beaches_intro": "Le vrai luxe ? Vous êtes à environ 200 mètres de la mer.", "beach1": "Environ 5 minutes à pied • sable • moins fréquentées que la Croisette • plages publiques et privées", "beach2": "Plages iconiques de Cannes • établissements privés • restaurants • transats • sports nautiques", "beach3": "L’une des plus jolies plages de Cannes • ambiance chic et tranquille", "beach4": "Sports nautiques & boat transfer", "map_title": "Carte", "map_intro": "Pour vous repérer tout de suite et voir le point précis de Casa Bisou.", "map_a": "Casa Bisou se trouve au 16 rue du Pré, au cœur du Suquet à Cannes.", "map_b": "Depuis ici, vous pouvez rejoindre à pied la mer, le marché Forville, le Vieux Port, les restaurants et le centre-ville.", "luggage_title": "Bagages", "luggage_intro": "Autant le dire clairement plutôt que créer un faux espoir.", "luggage_a": "Nous ne disposons malheureusement pas d’un service de dépôt bagages après le check-out.", "luggage_note": "Merci de vous organiser à l’avance pour le jour du départ.", "trash_title": "Poubelles", "trash_intro": "Pour garder l’appartement propre et sans insectes.", "trash_a": "Merci de jeter les poubelles chaque jour.", "trash_b": "Cela permet d’éviter les insectes indésirables, surtout quand il fait chaud.", "general_title": "Infos générales", "general_intro": "Section prête pour ajouter les instructions pratiques de la maison.", "general_a": "Vous pouvez expliquer ici comment utiliser le four, les plaques, la climatisation, le lave-linge, la télévision, la machine à café, etc.", "general_b": "Vous pouvez aussi ajouter les déchets, l’eau chaude, les interrupteurs, les télécommandes et d’autres informations utiles.", "contact_title": "Contacts", "contact_intro": "Pour toute nécessité pendant le séjour.", "contact_a": "Si vous avez besoin d’aide ou si un problème se présente, merci de nous contacter immédiatement par WhatsApp, téléphone ou email.", "thanks_title": "Merci", "thanks_intro": "Merci d’avoir choisi Casa Bisou.", "thanks_a": "Si vous vous êtes bien trouvés, un avis est toujours très apprécié.", "thanks_note": "Nous vous souhaitons un excellent séjour et vous remercions encore pour votre confiance."}, "en": {"hero_sub": "An elegant and practical digital guide. Everything guests need, just one tap away.", "contact_us": "Contact us", "open_map": "Open map", "home_footer": "Casa Bisou • digital guest guide", "back_home": "← Back to home", "nav_checkin": "Check-in", "nav_checkin_sub": "Arrival and access", "nav_checkout": "Check-out", "nav_checkout_sub": "Departure checklist", "nav_wifi": "Wi‑Fi", "nav_wifi_sub": "Network and password", "nav_climate": "Air conditioning", "nav_climate_sub": "Air and heating", "nav_bathroom": "Bathroom", "nav_bathroom_sub": "Important info", "nav_rules": "House rules", "nav_rules_sub": "House and pets", "nav_parking": "Parking", "nav_parking_sub": "Forville and route", "nav_restaurants": "Restaurants", "nav_restaurants_sub": "Our recommendations", "nav_beaches": "Beaches", "nav_beaches_sub": "Sea, watersports, boat transfer", "nav_map": "Map", "nav_map_sub": "Where we are", "nav_luggage": "Luggage", "nav_luggage_sub": "After check-out", "nav_trash": "Trash", "nav_trash_sub": "Where to take it", "nav_general": "General info", "nav_general_sub": "Appliances", "nav_contact": "Contact", "nav_contact_sub": "WhatsApp, phone, email", "nav_thanks": "Thank you", "nav_thanks_sub": "Enjoy your stay", "checkin_title": "Check-in", "checkin_intro": "Everything you need for a smooth arrival.", "checkin_a": "Check-in is from 4:00 PM.", "checkin_b": "Access is through the main entrance door with a code.", "checkin_c": "Once inside, you will find the key boxes on the left-hand side.", "checkin_d": "The whole building is part of our property.", "checkin_e": "You will receive the code and arrival instructions on the day of check-in.", "checkin_note": "Late arrival is absolutely fine: you can enter independently with no problem.", "checkout_title": "Check-out", "checkout_intro": "A quick checklist before leaving.", "checkout_a": "Check-out is by 10:00 AM.", "checkout_b": "We kindly ask you to respect this time so we can prepare the apartment properly for the next guests.", "checkout_c": "Turn off lights, air conditioning and heating.", "checkout_d": "Close doors and windows.", "checkout_e": "Leave the keys in the keybox.", "wifi_title": "Wi‑Fi", "wifi_intro": "Connection details.", "wifi_network": "Network name", "wifi_password": "Password", "climate_title": "Air conditioning / Heating", "climate_intro": "Comfort is welcome. Wasting energy is not.", "climate_a": "Please use the system responsibly during your stay.", "climate_b": "Please switch it off whenever you leave the apartment.", "climate_note": "A small gesture for you, a real difference for the environment.", "bath_title": "Bathroom", "bath_intro": "This point really matters.", "bath_a": "Please do not throw anything in the WC except toilet paper.", "bath_b": "No wipes, even if they say biodegradable or flushable.", "bath_c": "No sanitary products, paper towels or similar items.", "bath_d": "Nothing else. Seriously.", "bath_note": "Drain issues mean expensive repairs 😊🙏", "rules_title": "House rules", "rules_intro": "A few simple rules so everyone enjoys the stay.", "rules_a": "No smoking inside. Smoking is allowed only on the terrace, if there is one.", "rules_b": "Please avoid noise after 10:00 PM.", "rules_c": "Only registered guests are allowed to stay in the apartment.", "rules_d": "Please take care of the property as if it were your own.", "rules_e": "Pets are allowed if they are small or medium-sized, provided the property and the guests in the other apartments are respected.", "rules_f": "An additional fee of €50 is required for the extra cleaning related to pets.", "parking_title": "Parking", "parking_intro": "The most practical options near the apartment.", "parking_a": "Paid parking spaces are available in the nearby streets, depending on availability.", "parking_b": "About a 3-minute walk away, you will find the large covered Parking Forville garage.", "parking_c": "For the way back, it is best to exit on the Rue des Suisses side.", "restaurants_title": "Recommended restaurants", "restaurants_intro": "All just downstairs, in the historic Suquet district.", "restaurants_note": "Le Suquet is the historic heart of Cannes: perfect for an evening walk among restaurants and lovely little streets.", "rest1": "Local cuisine, simple and excellent", "rest2": "Oysters and prawns • ideal for lunch", "rest3": "Friendly atmosphere and a very appreciated address", "rest4": "Top meat, wine and quality", "rest5": "Much-loved French / Italian mix", "rest6": "Thai cuisine • fresh and tasty", "beaches_title": "Beaches", "beaches_intro": "The real luxury? You are only about 200 metres from the sea.", "beach1": "About 5 minutes on foot • sandy beaches • less crowded than the Croisette • public and private beaches", "beach2": "Iconic Cannes beaches • private beach clubs • restaurants • sunbeds • watersports", "beach3": "One of the loveliest beaches in Cannes • chic and peaceful atmosphere", "beach4": "Watersports & boat transfer", "map_title": "Map", "map_intro": "So guests can instantly see the exact Casa Bisou location.", "map_a": "Casa Bisou is located at 16 rue du Pré, in the heart of Le Suquet in Cannes.", "map_b": "From here, you can easily walk to the sea, Forville Market, the Old Port, restaurants and the town centre.", "luggage_title": "Luggage storage", "luggage_intro": "Better to say it clearly than create false hope.", "luggage_a": "Unfortunately, we do not have a luggage storage service after check-out.", "luggage_note": "Please organise accordingly for your departure day.", "trash_title": "Trash", "trash_intro": "To keep the apartment clean and avoid insects.", "trash_a": "We kindly ask you to take out the trash every day.", "trash_b": "This helps avoid unwanted insects, especially in warm weather.", "general_title": "General info", "general_intro": "Section ready for your practical house instructions.", "general_a": "Here you can explain how to use the oven, hob, air conditioning, washing machine, television, coffee machine, and more.", "general_b": "You can also add rubbish disposal, hot water, switches, remotes and any other useful information.", "contact_title": "Contact", "contact_intro": "For anything you may need during your stay.", "contact_a": "If you need help or if a problem comes up, please contact us immediately by WhatsApp, phone or email.", "thanks_title": "Thank you", "thanks_intro": "Thank you for choosing Casa Bisou.", "thanks_a": "If you enjoyed your stay, a review is always greatly appreciated.", "thanks_note": "We wish you a lovely stay and thank you again for your trust."}};
+
+function applyTranslations(lang) {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (translations[lang] && translations[lang][key] !== undefined) {
+      el.innerHTML = translations[lang][key];
+    }
+  });
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.lang === lang);
+  });
+}
+
+function openScreen(id) {
+  document.getElementById('home').classList.add('hidden');
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  const target = document.getElementById(id);
+  if (target) target.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function goHome() {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById('home').classList.remove('hidden');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+document.querySelectorAll('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => applyTranslations(btn.dataset.lang));
+});
+
+applyTranslations('it');
+</script>
+
+</body></html>
